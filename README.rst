@@ -5,6 +5,11 @@ RR is a family of shared-cell recurrent image models for PyTorch. This initial
 release contains two ImageNet-1K classifiers. Segmentation variants
 are reserved for a later release and are not included here.
 
+Authors
+-------
+
+Dmitry Iatsenko and Ivan S. Petrushin.
+
 Quick Start
 -----------
 
@@ -144,6 +149,12 @@ full ImageNet dataset, optimizer state or complete training histories. The
 scientific reproduction package remains the source for archived statistics and
 experiment-specific protocols. INT8 graphs from earlier development releases
 are not advertised as results for these final floating-point checkpoints.
+
+Citation
+--------
+
+Please cite the associated paper linked in MODEL_CARD.rst and the software
+entry in CITATION.cff when using these models.
 
 License
 -------
