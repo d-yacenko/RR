@@ -1,0 +1,15 @@
+Three unmodified example images from scikit-image 0.26.0:
+
+astronaut.png: NASA photograph of Eileen Collins; public domain.
+https://scikit-image.org/docs/stable/api/skimage.data.html#skimage.data.astronaut
+https://flic.kr/p/r9qvLn
+
+chelsea.png: Stefan van der Walt; CC0.
+https://scikit-image.org/docs/stable/api/skimage.data.html#skimage.data.chelsea
+
+coffee.png: Rachel Michetti, courtesy of Pikolo Espresso Bar; CC0.
+https://scikit-image.org/docs/stable/api/skimage.data.html#skimage.data.coffee
+
+The licenses and credits above are recorded in the scikit-image documentation.
+These are inference examples, not ImageNet validation data. No ground-truth
+ImageNet labels or benchmark accuracy are assigned to these three photographs.

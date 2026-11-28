@@ -1,0 +1,11 @@
+RR recurrent backbones
+Authors: Dmitry Iatsenko and Ivan S. Petrushin
+
+The classifier implementation derives from the authors' earlier GRLNet
+repository (local baseline commit 8964572) and retains its Apache-2.0 license.
+Public class and factory names, inference helpers, weight verification and
+optional integration interfaces are updated in this release.
+
+Research artifact identifiers are preserved in release_assets/MANIFEST.json.
+No original reproduction archive or source checkpoint is modified.
+Third-party example-image attribution: tests/data/ATTRIBUTION.txt.

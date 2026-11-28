@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite the paper linked in MODEL_CARD.rst and this software when using RR."
+title: "RR: Recurrent Backbones"
+type: software
+authors:
+  - family-names: "Iatsenko"
+    given-names: "Dmitry"
+  - family-names: "Petrushin"
+    given-names: "Ivan S."
+repository-code: "https://github.com/d-yacenko/RR"
+license: "Apache-2.0"
+version: "1.0.0"
+date-released: "2026-11-28"

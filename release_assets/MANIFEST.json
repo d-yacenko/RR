@@ -1,0 +1,38 @@
+{
+  "status": "RELEASE_V1_0_0",
+  "release_tag": "v1.0.0",
+  "source": "Fixed TMLR reproduction package; inference-only EMA serializations",
+  "accuracy_recomputed_here": false,
+  "assets": [
+    {
+      "model": "rr",
+      "file": "rr-imagenet1k-ed124e13.pth",
+      "bytes": 13012557,
+      "sha256": "ed124e1364403aaae41ff21860a182b4a5137e6705a421185a77c57cfc9ccb3d",
+      "source_archive_file": "weights/rrhrec40_dense_ema.pth",
+      "original_training_checkpoint_sha256": "75d586bdd5031fa8fa009fde618b133d5ad429e504cac81636c8daead01be4f2",
+      "selected_epoch": 111,
+      "completed_epochs": 120,
+      "imagenet1k_top1_percent": 69.768,
+      "imagenet1k_top5_percent": 88.964,
+      "tensors_changed": false,
+      "file_bytes_changed": false,
+      "download_url": "https://github.com/d-yacenko/RR/releases/download/v1.0.0/rr-imagenet1k-ed124e13.pth"
+    },
+    {
+      "model": "rr_lite",
+      "file": "rr-lite-imagenet1k-ce7ba090.pth",
+      "bytes": 5954999,
+      "sha256": "ce7ba09077a1f12151265a3cf9327572e029688185204408c53ebe49b62ffad8",
+      "source_archive_file": "weights/rrhrec40_lite_ema.pth",
+      "original_training_checkpoint_sha256": "79ac8b34ca2b3bfe0c904a2b84a48f85ceaa28d0c0da53a6fe9bb53a5507b6e2",
+      "selected_epoch": 295,
+      "completed_epochs": 300,
+      "imagenet1k_top1_percent": 68.442,
+      "imagenet1k_top5_percent": 88.284,
+      "tensors_changed": false,
+      "file_bytes_changed": false,
+      "download_url": "https://github.com/d-yacenko/RR/releases/download/v1.0.0/rr-lite-imagenet1k-ce7ba090.pth"
+    }
+  ]
+}
