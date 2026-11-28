@@ -79,14 +79,8 @@ estimates. Use ``rr_lite`` for the Lite model. Prediction performs RGB conversio
 short-side bilinear Resize224, CenterCrop224, ImageNet normalization and inference
 without gradients. The original image is not modified.
 
-Connection Troubleshooting
---------------------------
-
-``Connection reset by peer`` or ``SSL: UNEXPECTED_EOF_WHILE_READING`` during
-download indicates an interrupted network/TLS connection. Check the proxy/VPN
-used by the active Python kernel and retry. The wheel route avoids Git and
-source-build downloads, but still needs a working HTTPS connection. Do not
-disable certificate verification to bypass these errors.
+Offline Installation
+--------------------
 
 For an offline installation, first download the wheel and desired weight files
 from the release on a connected machine. With compatible dependencies already
