@@ -49,13 +49,23 @@ denote new model architectures or versions of unfinished training.
 Installation
 ------------
 
-Install the pinned release directly from GitHub::
+The recommended installation uses the prebuilt release wheel. It does not
+require Git or a source build::
 
-    pip install 'rr-backbones @ git+https://github.com/d-yacenko/RR.git@v1.0.0'
+    python -m pip install "https://github.com/d-yacenko/RR/releases/download/v1.0.0/rr_backbones-1.0.0-py3-none-any.whl"
+
+In a Jupyter/IPython notebook, install into the active kernel with::
+
+    %pip install "https://github.com/d-yacenko/RR/releases/download/v1.0.0/rr_backbones-1.0.0-py3-none-any.whl"
+
+Alternatively, install the same pinned release from source (requires Git and
+access to the Python package index for isolated build dependencies)::
+
+    python -m pip install 'rr-backbones @ git+https://github.com/d-yacenko/RR.git@v1.0.0'
 
 Or, from a local checkout::
 
-    pip install .
+    python -m pip install .
 
 Torch Hub also supports a local checkout without package installation::
 
@@ -68,6 +78,27 @@ and softmax probabilities. These probabilities are not calibrated confidence
 estimates. Use ``rr_lite`` for the Lite model. Prediction performs RGB conversion,
 short-side bilinear Resize224, CenterCrop224, ImageNet normalization and inference
 without gradients. The original image is not modified.
+
+Connection Troubleshooting
+--------------------------
+
+``Connection reset by peer`` or ``SSL: UNEXPECTED_EOF_WHILE_READING`` during
+download indicates an interrupted network/TLS connection. Check the proxy/VPN
+used by the active Python kernel and retry. The wheel route avoids Git and
+source-build downloads, but still needs a working HTTPS connection. Do not
+disable certificate verification to bypass these errors.
+
+For an offline installation, first download the wheel and desired weight files
+from the release on a connected machine. With compatible dependencies already
+installed, install the downloaded wheel with::
+
+    python -m pip install --no-index --no-deps /path/to/rr_backbones-1.0.0-py3-none-any.whl
+
+Load a downloaded checkpoint explicitly with
+``rr(weights='/path/to/rr-imagenet1k-ed124e13.pth').eval()`` instead of DEFAULT,
+which may need to download uncached weights. Release checksums are provided in
+``SHA256SUMS``. Restart the notebook kernel if an older RR module was already
+imported before installation.
 
 Native API
 ----------
